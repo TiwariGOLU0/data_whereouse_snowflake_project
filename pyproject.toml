@@ -1,5 +1,5 @@
 [project]
-name = "dbt-snowflag-project"
+name = "aws_dbt_snowflag_de_project"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
